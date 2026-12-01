@@ -6,13 +6,17 @@
 
 # Hello there, here are open-source tools for turning Markdown into websites for open education and&nbsp;publishing 👋🏼
 
-All projects share a common foundation: open, portable, and constraint-free Markdown files. Start simple with the no-signup [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app, self-host and customize further with the [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html), or go further still with a full, database-free CMS: free with [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html) or [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html), or with [Grav Helios Open Reader](https://hibbittsdesign.org/grav-helios-open-reader.html) or [Grav Helios Course Hub](https://hibbittsdesign.org/grav-helios-course-hub.html) on the Grav Premium Helios theme as a step up – see [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html). Easy to start with, easy to switch between, and easy to leave if your needs change. Not sure where to start? The [Share, Move, Reuse guide](https://share-move-reuse.hibbittsdesign.org/guide) is a short introduction.
+All projects share a common foundation: open, portable, and constraint-free Markdown files. Start simple with the no-signup [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app, lay out a new guide or course from a few answers with the [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/), self-host and customize further with the [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html), or go further still with a full, database-free CMS: free with [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html) or [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html), or with [Grav Helios Open Reader](https://hibbittsdesign.org/grav-helios-open-reader.html) or [Grav Helios Course Hub](https://hibbittsdesign.org/grav-helios-course-hub.html) on the Grav Premium Helios theme as a step up – see [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html). Easy to start with, easy to switch between, and easy to leave if your needs change. Not sure where to start? The [Share, Move, Reuse guide](https://share-move-reuse.hibbittsdesign.org/guide) is a short introduction.
 
 ## Recent Highlights
 
-**`PUBLISH` `FREE` [Docsify-This v2.2](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
+**`PUBLISH` `FREE` [Docsify-This v2.3](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
 🔗 [Docsify-This.net](https://docsify-this.net) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-this)  
 *Turn any online Markdown file into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
+
+**`CREATE` `FREE` `NEW` [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/)** (beta)  
+🔗 [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/paulhibbitts/docsify-site-creator)  
+*Answer a few questions and see your guide, textbook or course as a live site, then download all its Markdown files – for Docsify-This or a Docsify Starter Kit, ready to publish on GitHub or Codeberg*
 
 **`STATIC SITE` `FREE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
 🔗 [Open Courses](https://hibbitts-design.github.io/docsify-open-courses-starter-kit/) · [Guide](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-guide/) · [Multiple Guides](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-multiple-guides/) · 📦 [Open Courses Kit repository](https://github.com/hibbitts-design/docsify-open-courses-starter-kit) · 📦 [Open Publishing Kit repository](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit)  
@@ -27,7 +31,7 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 *One course or many on one site, each with its own menu, colour and header image – modules or weekly units, a blog for all courses or just one, and pages that embed in any LMS. The free successor to Grav Open Course Hub and Open MultiCourse Hub, on Grav 2 (a preview release)*
 
 **`MIGRATE` `BETA` Free Conversion Tools**  
-🔗 [Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org/) · [Common Cartridge Converter](https://grav-common-cartridge-converter.hibbittsdesign.org/) · [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/) · [Grav Converters](https://converters.hibbittsdesign.org/)  
+🔗 [Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org/) · [Common Cartridge Converter](https://grav-common-cartridge-converter.hibbittsdesign.org/) · [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/) · [Docsify and Grav Site Tools](https://tools.hibbittsdesign.org/)  
 *Convert a Pressbooks book, or a Canvas, Moodle, Brightspace, or Blackboard course, into the free Grav Open Publishing Space or Open Course Space (or Grav Premium Helios) – and move open guides and courses between Docsify and Grav, in either direction*
 
 **`PLUGINS` `NEW` [Mermaid](https://hibbittsdesign.org/cost-free-grav-projects.html#mermaid-plugin) and [LaTeX Math](https://hibbittsdesign.org/cost-free-grav-projects.html#latex-math-plugin)**  
@@ -48,7 +52,7 @@ See what [educators and users are saying](https://hibbittsdesign.org/testimonial
 ### 💻 Docsify Projects (docsify.js.org)
 A documentation-style platform for Markdown publishing that requires no Web server or build process, making it accessible to a broader audience.
 
-#### Docsify Web App
+#### Docsify Web Apps
 - [Docsify-This.net](https://docsify-this.net/) for content publishers, educators, creators and groups seeking a simple way to turn Markdown files into styled websites.
   - Docsify-This guide and course templates, ready to copy:
     - [Guide Site Template](https://github.com/hibbitts-design/docsify-this-guide-site)
@@ -62,6 +66,7 @@ A documentation-style platform for Markdown publishing that requires no Web serv
   - Loadable configurations for presentation content styles with Docsify-This:
     - [Basic Presentation](http://present.docsify-this.net)
     - [Presentation with Docsify Sidebar for Navigation](http://present-nav.docsify-this.net)
+- [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) (beta) for anyone starting a new guide, textbook or course site – a few answers and a live preview, then all its Markdown files, for Docsify-This or a Docsify Starter Kit.
 
 #### Docsify Starter Kits
 - [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) for course authors and facilitators. Best for users comfortable with GitHub/Codeberg basics, or willing to learn.
