@@ -14,8 +14,8 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 🔗 [Docsify-This.net](https://docsify-this.net) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-this)  
 *Turn any online Markdown file into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
 
-**`CREATE` `FREE` `NEW` [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/)** (beta)  
-🔗 [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-creator)  
+**`CREATE` `FREE` `NEW` [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/)** (beta)  
+🔗 [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
 *Answer a few questions and see your guide, textbook or course as a live site, then download all its Markdown files – for Docsify-This or a Docsify Starter Kit, ready to publish on GitHub or Codeberg*
 
 **`STATIC SITE` `FREE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
@@ -66,7 +66,7 @@ A documentation-style platform for Markdown publishing that requires no Web serv
   - Loadable configurations for presentation content styles with Docsify-This:
     - [Basic Presentation](http://present.docsify-this.net)
     - [Presentation with Docsify Sidebar for Navigation](http://present-nav.docsify-this.net)
-- [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) (beta) for anyone starting a new guide, textbook or course site – a few answers and a live preview, then all its Markdown files, for Docsify-This or a Docsify Starter Kit.
+- [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) (beta) for anyone starting a new guide, textbook or course site – a few answers and a live preview, then all its Markdown files, for Docsify-This or a Docsify Starter Kit.
 
 #### Docsify Starter Kits
 - [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) for course authors and facilitators. Best for users comfortable with GitHub/Codeberg basics, or willing to learn.
