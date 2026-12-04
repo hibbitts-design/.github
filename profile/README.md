@@ -15,7 +15,7 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 *Turn any online Markdown file into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
 
 **`CREATE` `FREE` `NEW` [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/)** (beta)  
-🔗 [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/paulhibbitts/docsify-site-creator)  
+🔗 [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-creator)  
 *Answer a few questions and see your guide, textbook or course as a live site, then download all its Markdown files – for Docsify-This or a Docsify Starter Kit, ready to publish on GitHub or Codeberg*
 
 **`STATIC SITE` `FREE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
