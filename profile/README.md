@@ -6,7 +6,7 @@
 
 # Hello there, here are open-source tools for turning Markdown into websites for open education and&nbsp;publishing 👋🏼
 
-All projects share a common foundation: open, portable, and constraint-free Markdown files. Start simple with the no-signup [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app, self-host and customize further with the [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html), or go further still with a full, database-free CMS: free with [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html) or [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html), or with [Grav Helios Open Reader](https://hibbittsdesign.org/grav-helios-open-reader.html) or [Grav Helios Course Hub](https://hibbittsdesign.org/grav-helios-course-hub.html) on the Grav Premium Helios theme as a step up – see [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html). Easy to start with, easy to switch between, and easy to leave if your needs change. Not sure where to start? The [Share, Move, Reuse guide](https://share-move-reuse.hibbittsdesign.org/guide) is a short introduction.
+All projects share a common foundation: open, portable, and constraint-free Markdown files. Start simple with the no-signup [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app, self-host and customize further with the [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html), or go further still with a full, database-free CMS: free with [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html) or [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html), or choose a Grav Premium Helios option, [Grav Helios Open Reader](https://hibbittsdesign.org/grav-helios-open-reader.html) or [Grav Helios Course Hub](https://hibbittsdesign.org/grav-helios-course-hub.html), with Helios’s app-like design and wide range of built-in components – see [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html). Easy to start with, easy to switch between, and easy to leave if your needs change. Not sure where to start? The [Share, Move, Reuse guide](https://share-move-reuse.hibbittsdesign.org/guide) is a short introduction.
 
 ## Recent Highlights
 
@@ -28,7 +28,7 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 
 **`FULL CMS` `FREE` `NEW` [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html)**  
 🔗 [Demo](https://demo.hibbittsdesign.org/grav-open-course-space/) · 📦 [GitHub repository](https://github.com/hibbitts-design/grav-skeleton-open-course-space) · ⬇️ [Download](https://github.com/hibbitts-design/grav-skeleton-open-course-space/releases/latest)  
-*One course or many on one site, each with its own menu, colour and header image – modules or weekly units, a blog for all courses or just one, and pages that embed in any LMS. The free successor to Grav Open Course Hub and Open MultiCourse Hub, on Grav 2 (a preview release)*
+*One course or many on one site, each with its own menu, colour and header image – modules or weekly units, a blog for all courses or just one, and pages that embed in any LMS. The successor to Grav Open Course Hub and Open MultiCourse Hub, on Grav 2 (a preview release)*
 
 **`MIGRATE` `BETA` Free Conversion Tools**  
 🔗 [Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org/) · [Common Cartridge Converter](https://grav-common-cartridge-converter.hibbittsdesign.org/) · [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/) · [Docsify and Grav Site Tools](https://tools.hibbittsdesign.org/)  
@@ -93,7 +93,7 @@ A highly customizable Markdown publishing platform, powered by the versatile Twi
 
 #### Grav Skeleton Packages
 
-> **Start free with Grav Open Publishing Space or Grav Open Course Space, and step up to Grav Helios Open Reader or Grav Helios Course Hub on the paid Grav Premium Helios theme.** See [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html), and [Free or Grav Premium Helios? Compare in Detail](https://hibbittsdesign.org/grav-projects-at-a-glance.html#free-or-helios) for a side-by-side comparison.
+> **Start free with Grav Open Publishing Space or Grav Open Course Space, or choose a Grav Premium Helios option – Grav Helios Open Reader or Grav Helios Course Hub – for Helios’s app-like design and wide range of built-in components.** See [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html), and [Free or Grav Premium Helios? Compare in Detail](https://hibbittsdesign.org/grav-projects-at-a-glance.html#free-or-helios) for a side-by-side comparison.
 
 - [Grav Open Publishing Space Skeleton](https://github.com/hibbitts-design/grav-skeleton-open-publishing-space) – free ([learn more](https://hibbittsdesign.org/grav-open-publishing-space.html))
   - Example Open Publishing Space variations:
