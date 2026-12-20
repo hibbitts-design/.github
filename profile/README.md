@@ -16,7 +16,7 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 
 **`CREATE` `FREE` `NEW` [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/)** (beta)  
 🔗 [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
-*Answer a few questions and see your guide, textbook or course as a live site, then download all its Markdown files – for Docsify-This or a Docsify Starter Kit, ready to publish on GitHub or Codeberg*
+*Answer a few questions and see your guide, textbook, course, workshop or project documentation as a live site, then publish it to GitHub or Codeberg right from your browser, or download it – for Docsify-This or a Docsify Starter Kit*
 
 **`STATIC SITE` `FREE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
 🔗 [Open Courses](https://hibbitts-design.github.io/docsify-open-courses-starter-kit/) · [Guide](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-guide/) · [Multiple Guides](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-multiple-guides/) · 📦 [Open Courses Kit repository](https://github.com/hibbitts-design/docsify-open-courses-starter-kit) · 📦 [Open Publishing Kit repository](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit)  
@@ -54,10 +54,12 @@ A documentation-style platform for Markdown publishing that requires no Web serv
 
 #### Docsify Web Apps
 - [Docsify-This.net](https://docsify-this.net/) for content publishers, educators, creators and groups seeking a simple way to turn Markdown files into styled websites.
-  - Docsify-This guide and course templates, ready to copy:
+  - Docsify-This templates, ready to copy:
     - [Guide Site Template](https://github.com/hibbitts-design/docsify-this-guide-site)
     - [Multiple Guides Site Template](https://github.com/hibbitts-design/docsify-this-multiple-guides-site)
     - [Courses Site Template](https://github.com/hibbitts-design/docsify-this-courses-site)
+    - [Workshop Site Template](https://github.com/hibbitts-design/docsify-this-workshop-site)
+    - [Project Documentation Site Template](https://github.com/hibbitts-design/docsify-this-project-docs-site)
   - Loadable configurations of popular LMS content styles for Docsify-This:
     - [Brightspace Config](http://load-brightspace.docsify-this.net)
     - [Canvas Config](http://load-canvas.docsify-this.net)
@@ -66,7 +68,7 @@ A documentation-style platform for Markdown publishing that requires no Web serv
   - Loadable configurations for presentation content styles with Docsify-This:
     - [Basic Presentation](http://present.docsify-this.net)
     - [Presentation with Docsify Sidebar for Navigation](http://present-nav.docsify-this.net)
-- [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) (beta) for anyone starting a new guide, textbook or course site – a few answers and a live preview, then all its Markdown files, for Docsify-This or a Docsify Starter Kit.
+- [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) (beta) for anyone starting a new guide, textbook, course, workshop or project documentation site – a few answers and a live preview, then publish it to GitHub or Codeberg, or download it, for Docsify-This or a Docsify Starter Kit.
 
 #### Docsify Starter Kits
 - [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) for course authors and facilitators. Best for users comfortable with GitHub/Codeberg basics, or willing to learn.
@@ -77,11 +79,13 @@ A documentation-style platform for Markdown publishing that requires no Web serv
       - [SFU-branded Colors Dark Theme](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu-styling-dark)
       - [SFU-branded Colors Dark Theme Auto](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu-styling-dark-auto)
       - [SFU-branded Colors Dual Visual Style Theme](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-dual-sfu-styling)
+      - [Workshop](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop)
 - [Docsify Open Courses Starter Kit](https://github.com/hibbitts-design/docsify-open-courses-starter-kit) for course authors and facilitators with one course or many – a Courses page of cards, and each course with its own sidebar and navbar (replaces the Docsify Open MultiCourse Starter Kit)
 - [Docsify Open Publishing Starter Kit](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit) for open publishers and digital content creators
   - Example Open Publishing Starter Kit variations:
       - [Guide](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-guide)
       - [Multiple Guides](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-multiple-guides)
+      - [Project Documentation](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-docs)
       - [Coverpage](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-coverpage)
       - [Docsify v5 Theme](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-docsify-v5-theme)
       - [Blog](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-blog)
