@@ -77,7 +77,6 @@ A documentation-style platform for Markdown publishing that requires no Web serv
       - [Dark Theme](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-dark)
       - [SFU-branded Colors Theme](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu-styling)
       - [SFU-branded Colors Dark Theme](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu-styling-dark)
-      - [SFU-branded Colors Dark Theme Auto](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu-styling-dark-auto)
       - [SFU-branded Colors Dual Visual Style Theme](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-dual-sfu-styling)
       - [Workshop](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop)
 - [Docsify Open Courses Starter Kit](https://github.com/hibbitts-design/docsify-open-courses-starter-kit) for course authors and facilitators with one course or many – a Courses page of cards, and each course with its own sidebar and navbar (replaces the Docsify Open MultiCourse Starter Kit)
