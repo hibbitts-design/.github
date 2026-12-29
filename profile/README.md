@@ -118,7 +118,7 @@ A highly customizable Markdown publishing platform, powered by the versatile Twi
   - Example Helios Course Hub variations:
     - [Single Course](https://demo.hibbittsdesign.org/grav-helios-course-hub/cpt-363-1/home) – one course, opened by its own address
 
-Also free: [Grav Learn2 with Git Sync](https://github.com/hibbitts-design/grav-skeleton-learn2-with-git-sync), a documentation site, in maintenance mode soon, with the Grav team's [Helios](https://getgrav.org/premium/helios) documentation theme for new sites – see [More Cost-Free Grav Projects](https://hibbittsdesign.org/cost-free-grav-projects.html).
+Also free: [Grav Learn2 with Git Sync](https://github.com/hibbitts-design/grav-skeleton-learn2-with-git-sync), a documentation site, in maintenance mode soon, with the Grav team's [Helios](https://getgrav.org/premium/helios) documentation theme for new sites – see [More Grav Projects](https://hibbittsdesign.org/cost-free-grav-projects.html).
 
 #### Grav Plugins
 - [Mermaid](https://github.com/hibbitts-design/grav-plugin-mermaid) – draws Mermaid diagrams from text in a page, matching the theme’s light or dark mode
