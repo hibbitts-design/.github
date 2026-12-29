@@ -10,27 +10,27 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 
 ## Recent Highlights
 
-**`PUBLISH` `FREE` [Docsify-This v2.3](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
+**`PUBLISH` [Docsify-This v2.3](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
 🔗 [Docsify-This.net](https://docsify-this.net) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-this)  
 *Turn any online Markdown file into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
 
-**`CREATE` `FREE` `NEW` [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/)**  
+**`CREATE` `NEW` [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/)**  
 🔗 [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
 *Answer a few questions and see your guide, textbook, course, project documentation or workshop as a live site, then publish it to GitHub or Codeberg right from your browser, or download it – for Docsify-This or a Docsify Starter Kit*
 
-**`STATIC SITE` `FREE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
+**`STATIC SITE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
 🔗 [Open Courses](https://hibbitts-design.github.io/docsify-open-courses-starter-kit/) · [Guide](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-guide/) · [Multiple Guides](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-multiple-guides/) · 📦 [Open Courses Kit repository](https://github.com/hibbitts-design/docsify-open-courses-starter-kit) · 📦 [Open Publishing Kit repository](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit)  
 *Your own site on GitHub Pages, with no build step – one course or many with a Courses page of cards, or open guides with their own covers and reading order*
 
-**`FULL CMS` `FREE` [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html)**  
+**`FULL CMS` [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html)**  
 🔗 [Demo](https://demo.hibbittsdesign.org/grav-open-publishing-quark2/) · 📦 [GitHub repository](https://github.com/hibbitts-design/grav-skeleton-open-publishing-space) · ⬇️ [Download](https://getgrav.org/downloads/skeletons#open-publishing-space-site)  
 *An open guide or book site, with a blog and almost any other Grav page alongside it – Keep My Place, a Previous/Next bar on phones, diagrams and math, and the Markdown of any page, on Grav 2 or 1.7*
 
-**`FULL CMS` `FREE` `NEW` [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html)**  
+**`FULL CMS` `NEW` [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html)**  
 🔗 [Demo](https://demo.hibbittsdesign.org/grav-open-course-space/) · 📦 [GitHub repository](https://github.com/hibbitts-design/grav-skeleton-open-course-space) · ⬇️ [Download](https://github.com/hibbitts-design/grav-skeleton-open-course-space/releases/latest)  
 *One course or many on one site, each with its own menu, colour and header image – modules or weekly units, a blog for all courses or just one, and pages that embed in any LMS. The successor to Grav Open Course Hub and Open MultiCourse Hub, on Grav 2*
 
-**`MIGRATE` `BETA` Free Conversion Tools**  
+**`MIGRATE` `BETA` Conversion Tools**  
 🔗 [Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org/) · [Common Cartridge Converter](https://grav-common-cartridge-converter.hibbittsdesign.org/) · [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/) · [Docsify and Grav Site Tools](https://tools.hibbittsdesign.org/)  
 *Convert a Pressbooks book, or a Canvas, Moodle, Brightspace, or Blackboard course, into the free Grav Open Publishing Space or Open Course Space (or Grav Premium Helios) – and move open guides and courses between Docsify and Grav, in either direction*
 
@@ -101,14 +101,14 @@ A highly customizable Markdown publishing platform, powered by the versatile Twi
 - [Grav Open Publishing Space Skeleton](https://github.com/hibbitts-design/grav-skeleton-open-publishing-space) – free ([learn more](https://hibbittsdesign.org/grav-open-publishing-space.html))
   - Example Open Publishing Space variations:
     - [Several Guides](https://demo.hibbittsdesign.org/grav-open-publishing-quark2-guides/)
-    - [Imported Pressbooks Book](https://demo.hibbittsdesign.org/grav-open-publishing-quark2-pressbooks-udl/) – converted with the free Pressbooks Converter
-    - [Converted to Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/docsify-this-open-publishing-space-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&collapsibleSidebarGroups=true&pagination=true&searchbox=true&name=Open%20Publishing%20Space%20Guides&zoom-images=true) – the skeleton's guides, converted with the free Grav Docsify Bridge
+    - [Imported Pressbooks Book](https://demo.hibbittsdesign.org/grav-open-publishing-quark2-pressbooks-udl/) – converted with the Pressbooks Converter
+    - [Converted to Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/docsify-this-open-publishing-space-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&collapsibleSidebarGroups=true&pagination=true&searchbox=true&name=Open%20Publishing%20Space%20Guides&zoom-images=true) – the skeleton's guides, converted with the Grav Docsify Bridge
 - [Grav Open Course Space Skeleton](https://github.com/hibbitts-design/grav-skeleton-open-course-space) – free, for one course or many
   - Example Open Course Space variations:
-    - [Imported LMS Course](https://demo.hibbittsdesign.org/variants/grav-open-course-space-common-cartridge-it2dda/) – converted with the free Common Cartridge Converter
+    - [Imported LMS Course](https://demo.hibbittsdesign.org/variants/grav-open-course-space-common-cartridge-it2dda/) – converted with the Common Cartridge Converter
 - [Grav Open Course Hub Skeleton](https://github.com/hibbitts-design/grav-skeleton-course-hub) – free, also for Grav 1.7; in maintenance mode soon, with Open Course Space for new sites ([learn more](https://hibbittsdesign.org/grav-open-course-hub.html))
   - Example Open Course Hub variations:
-    - [Converted to Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/docsify-this-open-course-hub-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&loadFooter=_footer.md&pagination=true&searchbox=true&name=CPT-363&zoom-images=true) – the skeleton's course, converted with the free Grav Docsify Bridge
+    - [Converted to Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/docsify-this-open-course-hub-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&loadFooter=_footer.md&pagination=true&searchbox=true&name=CPT-363&zoom-images=true) – the skeleton's course, converted with the Grav Docsify Bridge
 - [Grav Open MultiCourse Hub Skeleton](https://github.com/hibbitts-design/grav-skeleton-multicourse-hub) – free, for several courses, also for Grav 1.7; in maintenance mode soon, with Open Course Space for new sites ([learn more](https://hibbittsdesign.org/grav-open-course-hub.html#multicourse))
 - [Grav Helios Open Reader Skeleton](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader) – Grav Premium Helios theme required ([learn more](https://hibbittsdesign.org/grav-helios-open-reader.html))
   - Example Helios Open Reader variations:
