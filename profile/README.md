@@ -8,7 +8,7 @@
 
 All projects share a common foundation: open, portable, and constraint-free Markdown files.
 
-- **Start simple** with the no-signup [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app
+- **Start simple** with the no-signup [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app: turn Markdown files you already have online into web pages
 - **Set up a whole site** with the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/): answer a few questions, then publish it with Docsify-This or as a Docsify Starter Kit
 - **Self-host and customize further** with the [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)
 - **Go further still** with a full, database-free CMS: free with [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html) or [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html), or with the Grav Premium Helios theme as [Grav Helios Open Reader](https://hibbittsdesign.org/grav-helios-open-reader.html) or [Grav Helios Course Hub](https://hibbittsdesign.org/grav-helios-course-hub.html) (see [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html))
