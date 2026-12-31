@@ -4,7 +4,7 @@
   <img alt="HibbittsDesign.org – Instant Docsify-This, self-hosted Docsify Starter Kits, or full Grav CMS Projects, cost-free or premium" src="https://raw.githubusercontent.com/hibbitts-design/.github/main/profile/hibbittsdesign-readme-banner.png">
 </picture>
 
-# Hello there, here are open-source tools for turning Markdown into websites for open education and&nbsp;publishing 👋🏼
+# Hello there, and welcome to open Markdown publishing 👋🏼
 
 All projects share a common foundation: open, portable, and constraint-free Markdown files.
 
