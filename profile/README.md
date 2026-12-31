@@ -12,7 +12,7 @@ All projects share a common foundation: open, portable, and constraint-free Mark
 
 **`PUBLISH` [Docsify-This v2.3](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
 🔗 [Docsify-This.net](https://docsify-this.net) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-this)  
-*Turn any online Markdown file into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
+*Turn any online Markdown file, including a README on GitHub or Codeberg, into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
 
 **`CREATE` `NEW` [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/)**  
 🔗 [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
@@ -50,14 +50,15 @@ See what [educators and users are saying](https://hibbittsdesign.org/testimonial
 
 ## What’s happening these days?
 ### 💻 Docsify Projects (docsify.js.org)
-A documentation-style platform for Markdown publishing that requires no Web server or build process, making it accessible to a broader audience.
+A documentation-style platform for Markdown publishing that requires no web server or build process, making it accessible to a broader audience.
 
 #### Docsify Web Apps
-- [Docsify-This.net](https://docsify-this.net/) for content publishers, educators, creators and groups seeking a simple way to turn Markdown files into styled websites.
+- [Docsify-This.net](https://docsify-this.net/) for educators, researchers, developers and creators seeking a simple way to turn Markdown files into styled websites.
   - Docsify-This templates, ready to copy:
     - [Guide Site Template](https://github.com/hibbitts-design/docsify-this-guide-site)
     - [Multiple Guides Site Template](https://github.com/hibbitts-design/docsify-this-multiple-guides-site)
     - [Courses Site Template](https://github.com/hibbitts-design/docsify-this-courses-site)
+    - [Workshop Page Template](https://github.com/hibbitts-design/docsify-this-workshop-page)
     - [Workshop Site Template](https://github.com/hibbitts-design/docsify-this-workshop-site)
     - [Project Documentation Site Template](https://github.com/hibbitts-design/docsify-this-project-docs-site)
   - Loadable configurations of popular LMS content styles for Docsify-This:
@@ -129,7 +130,7 @@ Also available: [Grav Learn2 with Git Sync](https://github.com/hibbitts-design/g
 
 ### 🛟 Online Course Design
 
-To help teams and individual educators create better online experiences for their students, the [Canvas LMS site](https://sfu.instructure.com/courses/2602) for my most recent highly successful offering of SFU CMPT-363 User Interface Design (which was redesigned as an online and more scalable variation of the traditional 3rd-year face-to-face course) remains public. The source content for this course, along with the previous two offerings, is also available at the [CMPT-363 Hub Standalone site](https://paulhibbitts.github.io/cmpt-363) built with the [Docsify Open MultiCourse Starter Kit](https://github.com/hibbitts-design/docsify-open-multicourse-starter-kit).
+To help teams and individual educators create better online experiences for their students, the [Canvas LMS site](https://sfu.instructure.com/courses/2602) for my most recent offering of SFU CMPT-363 User Interface Design (which was redesigned as an online and more scalable variation of the traditional 3rd-year face-to-face course) remains public. The source content for this course, along with the previous two offerings, is also available at the [CMPT-363 Hub Standalone site](https://paulhibbitts.github.io/cmpt-363) built with the [Docsify Open MultiCourse Starter Kit](https://github.com/hibbitts-design/docsify-open-multicourse-starter-kit).
 
 ### 🙏🏼 Open Source Contributions
 
@@ -137,14 +138,14 @@ I also support several related open-source projects, including [Mastodon](https:
 
 ### ☕️ Informational Meetups
 
-Having benefited from informational interviews early in my career, I welcome similar requests for coffee meetups in #YVR when my extensive experience in higher education instruction, the craft of interaction design, and professional consulting practices can be of value.
+Having benefited from informational interviews early in my career, I welcome similar requests for coffee meetups in #YVR when my extensive experience in higher education instruction, the craft of interaction design, and consulting practices can be of value.
 
 ### 🌱 Always learning, always designing, always building
 
 [![GitHub Streak](https://github-readme-streak-stats-cyan-nine.vercel.app?user=paulhibbitts)](https://git.io/streak-stats)
 
 ## Additional services provided
-While all my open-source tools are freely available for anyone to use and benefit from, I also offer professional services for teams or organizations seeking personalized support. Drawing on experience from over 140 software projects spanning 25 years of professional consulting, these services help create better outcomes and experiences with open content publishing. See the [Services page](https://hibbittsdesign.org/services.html) for details, or [Contact me](https://hibbittsdesign.org/contact.html) or send a note to [paul@hibbittsdesign.org](mailto:paul@hibbittsdesign.org).
+While all my open-source tools are freely available for anyone to use and benefit from, I also offer services for teams or organizations seeking personalized support. Drawing on experience from over 140 software projects spanning 25 years of consulting, these services help create better outcomes and experiences with open content publishing. See the [Services page](https://hibbittsdesign.org/services.html) for details, or [Contact me](https://hibbittsdesign.org/contact.html) or send a note to [paul@hibbittsdesign.org](mailto:paul@hibbittsdesign.org).
 
 ## Supporting my projects
 
