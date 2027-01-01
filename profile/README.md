@@ -17,11 +17,11 @@ Easy to start with, easy to switch between, and easy to leave if your needs chan
 
 ## Recent Highlights
 
-**`PUBLISH` [Docsify-This v2.3](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
+**`PUBLISH` [Docsify-This v2.4](https://hibbittsdesign.org/docsify-this.html)** (built with Docsify v5.1)  
 🔗 [Docsify-This.net](https://docsify-this.net) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-this)  
 *Turn any online Markdown file, including a README on GitHub or Codeberg, into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
 
-**`CREATE` `NEW` [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/)**  
+**`CREATE` `NEW` [Docsify Site Starter v1.0](https://docsify-site-starter.hibbittsdesign.org/)**  
 🔗 [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
 *Answer a few questions and see your guide, textbook, course, project documentation or workshop as a live site, then publish it to GitHub or Codeberg right from your browser, or download it – for Docsify-This or a Docsify Starter Kit*
 
