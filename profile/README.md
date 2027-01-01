@@ -76,7 +76,7 @@ A documentation-style platform for Markdown publishing that requires no web serv
   - Loadable configurations for presentation content styles with Docsify-This:
     - [Basic Presentation](http://present.docsify-this.net)
     - [Presentation with Docsify Sidebar for Navigation](http://present-nav.docsify-this.net)
-- [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) for anyone starting a new guide, textbook, course, project documentation or workshop site – a few answers and a live preview, then publish it to GitHub or Codeberg, or download it, for Docsify-This or a Docsify Starter Kit.
+- [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) for anyone starting a new guide, textbook, course, project documentation or workshop site – see it take shape in a live preview, then publish it to GitHub or Codeberg, or download it, for Docsify-This or a Docsify Starter Kit.
 
 #### Docsify Starter Kits
 - [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) for course authors and facilitators. Best for users comfortable with GitHub/Codeberg basics, or willing to learn.
