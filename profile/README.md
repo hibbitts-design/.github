@@ -9,7 +9,7 @@
 All projects share a common foundation: open, portable, and constraint-free Markdown files.
 
 - **Start simple** with the no-signup  [Docsify-This](https://hibbittsdesign.org/docsify-this.html) web app: turn Markdown files you already have online into web pages or sites.
-- **Set up a whole site** with the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/): answer a few questions, then publish it with Docsify-This or as a Docsify Starter Kit 
+- **Set up a whole site** with the [Docsify Site Starter](https://docsify-site-starter.net/): answer a few questions, then publish it with Docsify-This or as a Docsify Starter Kit 
 - **Self-host and customize further** with the [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)
 - **Go further still** with a full, database-free CMS: free with [Grav Open Publishing Space](https://hibbittsdesign.org/grav-open-publishing-space.html) or [Grav Open Course Space](https://hibbittsdesign.org/grav-open-course-space.html), or with the Grav Premium Helios theme as [Grav Helios Open Reader](https://hibbittsdesign.org/grav-helios-open-reader.html) or [Grav Helios Course Hub](https://hibbittsdesign.org/grav-helios-course-hub.html) (see [Grav CMS Projects at a Glance](https://hibbittsdesign.org/grav-projects-at-a-glance.html))
 
@@ -21,8 +21,8 @@ Easy to start with, easy to switch between, and easy to leave if your needs chan
 🔗 [Docsify-This.net](https://docsify-this.net) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-this)  
 *Turn any online Markdown file, including a README on GitHub or Codeberg, into a shareable, styled web page – instantly, with no signup and no build step. 🏆 Open Infrastructure Finalist, 2024 Open Education Awards for Excellence*
 
-**`CREATE` `NEW` [Docsify Site Starter v1.0](https://docsify-site-starter.hibbittsdesign.org/)**  
-🔗 [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
+**`CREATE` `NEW` [Docsify Site Starter v1.0](https://docsify-site-starter.net/)**  
+🔗 [Docsify Site Starter](https://docsify-site-starter.net/) · 📦 [GitHub repository](https://github.com/hibbitts-design/docsify-site-starter)  
 *Answer a few questions and see your guide, textbook, course, project documentation or workshop as a live site, then publish it to GitHub or Codeberg right from your browser, or download it – for Docsify-This or a Docsify Starter Kit*
 
 **`STATIC SITE` `NEW` [Docsify Starter Kits](https://hibbittsdesign.org/docsify-starter-kits.html)**  
@@ -76,7 +76,7 @@ A documentation-style platform for Markdown publishing that requires no web serv
   - Loadable configurations for presentation content styles with Docsify-This:
     - [Basic Presentation](http://present.docsify-this.net)
     - [Presentation with Docsify Sidebar for Navigation](http://present-nav.docsify-this.net)
-- [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) for anyone starting a new guide, textbook, course, project documentation or workshop site – see it take shape in a live preview, then publish it to GitHub or Codeberg, or download it, for Docsify-This or a Docsify Starter Kit.
+- [Docsify Site Starter](https://docsify-site-starter.net/) for anyone starting a new guide, textbook, course, project documentation or workshop site – see it take shape in a live preview, then publish it to GitHub or Codeberg, or download it, for Docsify-This or a Docsify Starter Kit.
 
 #### Docsify Starter Kits
 - [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) for course authors and facilitators. Best for users comfortable with GitHub/Codeberg basics, or willing to learn.
